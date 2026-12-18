@@ -1,6 +1,6 @@
 [package]
 name = "rushdown-alert"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 rust-version = "1.87"
 description = "GitHub style alert blocks extension for rushdown markdown parser"
@@ -26,4 +26,4 @@ alloc = []
 no-std = ["alloc", "rushdown/no-std"]
 
 [dependencies]
-rushdown = { version = "0.19.0", default-features = false }
+rushdown = { version = "0.20.0", default-features = false }
